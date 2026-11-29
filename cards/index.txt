@@ -289,3 +289,5 @@ a2c2b59e4c0f	2026-11-26 CME Group NYSE Markets Media 美国交易所处理量创
 f26091b1c96a	2026-11-27 SRB Regulation Tomorrow 单一处置委员会（SRB）发布 2027 年工作计划.md
 d2985e457905	2026-11-28 FCA 演讲：网络韧性——在威胁演变中建立信心.md
 d3478f7b3ae0	2026-11-27 CloudMargin Risk.net Risk Awards 2027 年度抵押品管理与优化产品：CloudMar.md
+5d6bc7c51c02	2026-11-27 Cboe Clear Europe Markets Media Cboe Clear Europe 年内客户股票清算笔.md
+1d112db7b1e5	2026-11-27 DTCC Markets Media DTCC 代币化服务考虑增加新功能.md
