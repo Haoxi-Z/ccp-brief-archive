@@ -291,3 +291,8 @@ d2985e457905	2026-11-28 FCA 演讲：网络韧性——在威胁演变中建立�
 d3478f7b3ae0	2026-11-27 CloudMargin Risk.net Risk Awards 2027 年度抵押品管理与优化产品：CloudMar.md
 5d6bc7c51c02	2026-11-27 Cboe Clear Europe Markets Media Cboe Clear Europe 年内客户股票清算笔.md
 1d112db7b1e5	2026-11-27 DTCC Markets Media DTCC 代币化服务考虑增加新功能.md
+8ec8acc12da6	2026-11-29 美联储 Finadium 美联储：对冲基金回购折扣率“出人意料地稳定”.md
+f9b8891c5f96	2026-11-27 EBA Markets Media EBA 研究稳定币在 DeFi 中的使用.md
+314cdfa21a0f	2026-11-27 Zodia Custody Markets Media Zodia Custody 披露安全事件.md
+8dc7fd82b9d0	2026-11-27 STOXX（德意志交易所） Markets Media STOXX 与 ACU Markets 探索 AI 算力基准指.md
+16ba2c2c9fb0	2026-11-27 SIX Swiss Exchange Markets Media BIT AM 在 SIX 上市瑞士首只现货比特币 E.md
