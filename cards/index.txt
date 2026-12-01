@@ -296,9 +296,19 @@ f9b8891c5f96	2026-11-27 EBA Markets Media EBA 研究稳定币在 DeFi 中的使�
 314cdfa21a0f	2026-11-27 Zodia Custody Markets Media Zodia Custody 披露安全事件.md
 8dc7fd82b9d0	2026-11-27 STOXX（德意志交易所） Markets Media STOXX 与 ACU Markets 探索 AI 算力基准指.md
 16ba2c2c9fb0	2026-11-27 SIX Swiss Exchange Markets Media BIT AM 在 SIX 上市瑞士首只现货比特币 E.md
-e1a9e1feb854	2026-11-30 FSB Finadium FSB：全球 OTC 衍生品市场改革“进展良好”.md
+06e61988c2dd	2026-11-30 FSB：全球 OTC 衍生品市场改革“进展良好”（2026 年实施进展报告）.md
 3f94c6b58347	2026-11-30 ECB 瑞典央行 Markets Media 瑞典将加入 T2：瑞典克朗大额支付迁入欧元体系 RTGS.md
 4c59c5c91445	2026-11-30 欧盟委员会 Markets Media 欧盟委员会无条件批准德意志交易所收购 Allfunds.md
+1dc1ace43175	2026-12-01 英格兰银行 PRA Finadium Bank Sepah 英国子行进入处置程序.md
+57d37c03f71d	2026-12-01 SEC Finadium SEC 暂停盘后交易的融券 locate 要求，在 24 7 交易上“走钢丝”.md
+5170a41f85da	2026-11-30 FSB Risk.net 专访 FSB Schindler：技术威胁与新型监管.md
+84a87d2e2dc6	2026-11-30 AMLA Regulation Tomorrow AMLA 发布可疑交易报告及交易记录格式 ITS 草案最终报告.md
+8c89fd6ab871	2026-11-30 EBA 欧盟委员会 Regulation Tomorrow 第三国分行监管合作与监管联席会议 RTS 草案.md
 b82ab1881771	2026-11-30 Eurex Repo Eurex Clearing Finadium Eurex Repo GC Pooling 新增.md
 2f16ded1b379	2026-11-30 CME Group Markets Media CME 将推出两只 CORSIA 碳抵消期货.md
 f0ecdc8fc4f3	2026-11-30 B3 Markets Media B3 联合巴西大型银行开发巴西雷亚尔稳定币 Open BRL.md
+fb9673215494	2026-12-01 Tradeweb CCIL Markets Media Tradeweb 上线印度国债交易.md
+b99e38be690b	2026-12-01 OTC 衍生品交易商（G-SIB 评估数据） Risk.net 德意志银行超越摩根大通成第二大 OTC 衍生品交易商.md
+23147373f4b2	2026-11-30 Matter Labs Markets Media Prividium Connect 推动区块链互操作.md
+36807380c80f	2026-11-30 证券借贷市场（资管机构） Finadium 证券借贷中的资管机构如何看技术、DLT 与 AI.md
+a4276edb6ce1	2026-11-30 Journal of Risk Model Validation Risk.net 机器学习模型的单调性与异方差性：信.md
