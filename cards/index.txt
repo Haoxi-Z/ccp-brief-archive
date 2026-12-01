@@ -296,3 +296,9 @@ f9b8891c5f96	2026-11-27 EBA Markets Media EBA 研究稳定币在 DeFi 中的使�
 314cdfa21a0f	2026-11-27 Zodia Custody Markets Media Zodia Custody 披露安全事件.md
 8dc7fd82b9d0	2026-11-27 STOXX（德意志交易所） Markets Media STOXX 与 ACU Markets 探索 AI 算力基准指.md
 16ba2c2c9fb0	2026-11-27 SIX Swiss Exchange Markets Media BIT AM 在 SIX 上市瑞士首只现货比特币 E.md
+e1a9e1feb854	2026-11-30 FSB Finadium FSB：全球 OTC 衍生品市场改革“进展良好”.md
+3f94c6b58347	2026-11-30 ECB 瑞典央行 Markets Media 瑞典将加入 T2：瑞典克朗大额支付迁入欧元体系 RTGS.md
+4c59c5c91445	2026-11-30 欧盟委员会 Markets Media 欧盟委员会无条件批准德意志交易所收购 Allfunds.md
+b82ab1881771	2026-11-30 Eurex Repo Eurex Clearing Finadium Eurex Repo GC Pooling 新增.md
+2f16ded1b379	2026-11-30 CME Group Markets Media CME 将推出两只 CORSIA 碳抵消期货.md
+f0ecdc8fc4f3	2026-11-30 B3 Markets Media B3 联合巴西大型银行开发巴西雷亚尔稳定币 Open BRL.md
