@@ -312,3 +312,6 @@ b99e38be690b	2026-12-01 OTC 衍生品交易商（G-SIB 评估数据） Risk.net 
 23147373f4b2	2026-11-30 Matter Labs Markets Media Prividium Connect 推动区块链互操作.md
 36807380c80f	2026-11-30 证券借贷市场（资管机构） Finadium 证券借贷中的资管机构如何看技术、DLT 与 AI.md
 a4276edb6ce1	2026-11-30 Journal of Risk Model Validation Risk.net 机器学习模型的单调性与异方差性：信.md
+2d8ed8a63baf	2026-12-02 港交所（HKEX） Reuters 港交所 Core Climate 完成代币化碳信用结算试点.md
+3197512cc247	2026-12-01 尼日利亚央行 Finadium 尼日利亚央行拟于 2027 年一季度推出银行间回购市场.md
+c8621cdece13	2026-12-01 GLEIF Veridian Finadium GLEIF 认可 Cardano 分拆公司 Veridian 为钱包型.md
