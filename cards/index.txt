@@ -312,6 +312,25 @@ b99e38be690b	2026-12-01 OTC 衍生品交易商（G-SIB 评估数据） Risk.net 
 23147373f4b2	2026-11-30 Matter Labs Markets Media Prividium Connect 推动区块链互操作.md
 36807380c80f	2026-11-30 证券借贷市场（资管机构） Finadium 证券借贷中的资管机构如何看技术、DLT 与 AI.md
 a4276edb6ce1	2026-11-30 Journal of Risk Model Validation Risk.net 机器学习模型的单调性与异方差性：信.md
+f6bc6595b13d	2026-12-02 CFTC Markets Media CFTC 公布 24 7 交易圆桌会议参会名单.md
+445981bf058d	2026-12-02 FSB 演讲：做好危机准备——将处置框架转化为有效行动.md
+9d90965af087	2026-12-02 ECB 欧洲央行发布新一期数字欧元进展报告.md
+3d0dce0aaed9	2026-12-02 EBA 最新 MREL 仪表盘：要求保持稳定，自救（bail-in）仍为首选处置策略.md
+803a1d3c40b5	2026-12-01 EBA 报告：稳定币市场快速增长、集中度高，需加强审查.md
+045b84bb5fbb	2026-12-02 南非储备银行（SARB） Finadium 南非央行计划推出三方回购以提振回购市场.md
+30f73a10fd2a	2026-12-02 FCA：索赔管理市场快速增长暴露薄弱环节和严重不当做法.md
+c46b31d9788d	2026-12-02 FCA Regulation Tomorrow FCA 更新寿险公司身故理赔流程多机构审查结论.md
+5edb6cbbcd92	2026-12-02 DTCC FICC Markets Media 道富完成 FICC“Collateral-in-Lieu”服务首批交易.md
+b5a28420ee55	2026-12-02 OCC Finadium OCC 11 月证券借贷日均贷出价值 2,078 亿美元，同比 +8%.md
+02c7c634d0e0	2026-12-02 CME BrokerTec Finadium BrokerTec 11 月美国回购日均名义成交 4,171 亿美元，同.md
+147f3a482efc	2026-12-02 交易所（行业评论） DerivSource 为何新一代交易所需要原生构建而非“拼接加装”.md
+efba194b2aa9	2026-12-01 Quantitative Brokers Markets Media 新星人物：Quantitative Broker.md
+1889e774611f	2026-12-01 摩根大通 Risk.net 年度奖项：跨资产及结构化产品定价与分析——摩根大通.md
+97f9ad648b78	2026-12-02 ISDA 回应 CPMI-IOSCO《FMI 网络韧性工具包》咨询.md
+7a72493bf735	2026-12-02 ISDA 三菱日联银行采用 ISDA 数字化监管报告（DRR）方案.md
+d013f2d1e34e	2026-12-02 ISDA REGnosys Finadium CDM 进入南非：ISDA DRR 首个“绿地”测试.md
+fbab94fbf877	2026-12-01 ISDA 就 IASB 风险缓释会计（RMA）征求意见稿致函.md
+5fcb3480bb00	2026-12-02 MFA Markets Media MFA 敦促 SEC 在代币化交易发展中保护市场.md
 2d8ed8a63baf	2026-12-02 港交所（HKEX） Reuters 港交所 Core Climate 完成代币化碳信用结算试点.md
 3197512cc247	2026-12-01 尼日利亚央行 Finadium 尼日利亚央行拟于 2027 年一季度推出银行间回购市场.md
 c8621cdece13	2026-12-01 GLEIF Veridian Finadium GLEIF 认可 Cardano 分拆公司 Veridian 为钱包型.md
