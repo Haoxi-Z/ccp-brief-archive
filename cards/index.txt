@@ -338,3 +338,7 @@ ae97cb4ae815	2026-12-02 CME Group CME 集团 11 月日均成交 3,950 万张，�
 98bc27d555b4	2026-12-02 Clearstream Finadium Clearstream 将 ESM 数字原生债券纳入抵押品服务.md
 42485814f6ae	2026-12-02 港交所（HKCC） 每日经济新闻 港交所旗下香港期货结算公司调整抵押品扣减率.md
 e1b7a68677c2	2026-12-02 EquiLend Finadium EquiLend：11 月全球证券借贷收入 15.3 亿美元，亚太占股票收入近半.md
+e5600836ecf6	2026-12-03 Alpaca Clearing Markets Media FINRA 批准 Alpaca 托管、清算数字资产证券.md
+7afcfd88167f	2026-12-02 STS Digital Markets Media STS Digital 扩大合格抵押品范围.md
+1eddb69fbf37	2026-12-03 S&P Global（Platts） Markets Media 标普全球 Platts 推出美国 GPU 算力价格评.md
+4e68d83118d8	2026-12-03 UBS Finadium UBS：全球亿万富豪财富创 19.7 万亿美元新高.md
