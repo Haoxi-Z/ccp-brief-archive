@@ -334,3 +334,7 @@ fbab94fbf877	2026-12-01 ISDA 就 IASB 风险缓释会计（RMA）征求意见稿
 2d8ed8a63baf	2026-12-02 港交所（HKEX） Reuters 港交所 Core Climate 完成代币化碳信用结算试点.md
 3197512cc247	2026-12-01 尼日利亚央行 Finadium 尼日利亚央行拟于 2027 年一季度推出银行间回购市场.md
 c8621cdece13	2026-12-01 GLEIF Veridian Finadium GLEIF 认可 Cardano 分拆公司 Veridian 为钱包型.md
+ae97cb4ae815	2026-12-02 CME Group CME 集团 11 月日均成交 3,950 万张，创 11 月纪录、同比 +19%.md
+98bc27d555b4	2026-12-02 Clearstream Finadium Clearstream 将 ESM 数字原生债券纳入抵押品服务.md
+42485814f6ae	2026-12-02 港交所（HKCC） 每日经济新闻 港交所旗下香港期货结算公司调整抵押品扣减率.md
+e1b7a68677c2	2026-12-02 EquiLend Finadium EquiLend：11 月全球证券借贷收入 15.3 亿美元，亚太占股票收入近半.md
