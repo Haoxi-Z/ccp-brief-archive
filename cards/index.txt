@@ -342,3 +342,16 @@ e5600836ecf6	2026-12-03 Alpaca Clearing Markets Media FINRA 批准 Alpaca 托管
 7afcfd88167f	2026-12-02 STS Digital Markets Media STS Digital 扩大合格抵押品范围.md
 1eddb69fbf37	2026-12-03 S&P Global（Platts） Markets Media 标普全球 Platts 推出美国 GPU 算力价格评.md
 4e68d83118d8	2026-12-03 UBS Finadium UBS：全球亿万富豪财富创 19.7 万亿美元新高.md
+4a840a3e1337	2026-12-03 SIFMA ISDA FIA Finadium 三大行业协会致函美联储：应将稳定币列为合格抵押品.md
+84c2cb432d19	2026-12-03 CME Group Finadium CME 组合交叉保证金每日节省激增至 140 亿美元.md
+3af10b1e5e27	2026-12-03 Broadridge Finadium Broadridge DLR 11 月日均回购量创 3,970 亿美元纪录.md
+589d2c6792b7	2026-12-03 TSV LLC Canton Network Markets Media 首笔代币化证券交易场所（TSV）交易提供范本.md
+fd36f17c2054	2026-12-03 Tradeweb Markets Media Tradeweb CEO：向代币化美债交易转型将以“年”而非“十年”计.md
+e15fbd9f2a6a	2026-12-03 英国金边债券回购市场 Finadium Hedgeweek 散户追捧低票息英国国债扭曲回购市场.md
+5965dcbc10f2	2026-12-03 英格兰银行 FCA 英格兰银行与 FCA 发布《人工智能联盟报告 2026》.md
+1fc815fb5254	2026-12-03 英格兰银行周报（2026 年 12 月 2 日）.md
+333204e0d0d3	2026-12-03 俄罗斯央行 Finadium 俄罗斯央行将恢复一个月期回购拍卖.md
+4359bf352354	2026-12-03 英国财政部 Regulation Tomorrow 《2023 年金融服务与市场法》（第 16 号生效）条例 2026.md
+612f7487a56c	2026-12-03 FCA Regulation Tomorrow FCA PS26 27：简化养老金与投资建议规则.md
+9741c381a729	2026-12-03 FCA 博客：诉讼融资——“促进司法可及”不能成为违法理由.md
+5f8ebbc127c2	2026-12-03 AMLA Regulation Tomorrow 欧盟反洗钱局（AMLA）发布洗钱风险评估与监测指引.md
