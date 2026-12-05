@@ -355,3 +355,16 @@ e15fbd9f2a6a	2026-12-03 英国金边债券回购市场 Finadium Hedgeweek 散户
 612f7487a56c	2026-12-03 FCA Regulation Tomorrow FCA PS26 27：简化养老金与投资建议规则.md
 9741c381a729	2026-12-03 FCA 博客：诉讼融资——“促进司法可及”不能成为违法理由.md
 5f8ebbc127c2	2026-12-03 AMLA Regulation Tomorrow 欧盟反洗钱局（AMLA）发布洗钱风险评估与监测指引.md
+bfc028c204cb	2026-12-04 SIFMA 美国国债清算 The DESK SIFMA：美债集中清算扩展按计划推进.md
+f169ef856a0f	2026-12-04 FCA Regulation Tomorrow FCA 第 54 期季度咨询文件.md
+19ec954808f0	2026-12-04 APRA Regulation Tomorrow 澳大利亚审慎监管局就重要服务提供商（MSP）和关键业务信息收集的新报.md
+3aa579ebcd3e	2026-12-04 欧洲议会 ECON Regulation Tomorrow ECON 就 PSD3 与 PSR 提出二读建议.md
+e38cdb3f0660	2026-12-04 AMLA Regulation Tomorrow 欧盟反洗钱局发布中央联络点框架报告.md
+41457c4741f2	2026-12-04 Norton Rose Fulbright Regulation Tomorrow 跨境反洗钱月度动态.md
+dde958a820c9	2026-12-04 港交所（HKEX） Markets Media 港交所就增设早市、晚市交易时段的可行性征求意见.md
+7969fa6c913c	2026-12-04 Eurex Repo Finadium Eurex Repo 11 月 GC Pooling 日均成交 3,149 亿.md
+b5d1d197c08b	2026-12-04 Cboe Global Markets Markets Media Cboe 自营指数期权 11 月成交创纪录.md
+209d840c3bdd	2026-12-04 Tradeweb Finadium Tradeweb 11 月回购日均成交 8,448 亿美元，同比 +2%.md
+b03cf5a4c4ce	2026-12-04 Tradeweb Markets Media Tradeweb 完成首笔全电子化 MBS 组合交易.md
+8bc42932c5bd	2026-12-04 Cboe Global Markets Markets Media 专访 Cboe 的 Heidi Fischer：应.md
+c53456e3004e	2026-12-04 Huntington Bancshares Risk.net Huntington 衍生品抵押品增至四倍，达创纪录的.md
