@@ -368,3 +368,4 @@ b5d1d197c08b	2026-12-04 Cboe Global Markets Markets Media Cboe 自营指数期�
 b03cf5a4c4ce	2026-12-04 Tradeweb Markets Media Tradeweb 完成首笔全电子化 MBS 组合交易.md
 8bc42932c5bd	2026-12-04 Cboe Global Markets Markets Media 专访 Cboe 的 Heidi Fischer：应.md
 c53456e3004e	2026-12-04 Huntington Bancshares Risk.net Huntington 衍生品抵押品增至四倍，达创纪录的.md
+f2492c6e46d8	2026-12-06 美国 OFR Finadium 美国金融研究办公室年报聚焦回购市场数据分析.md
