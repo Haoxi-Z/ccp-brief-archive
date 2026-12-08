@@ -369,3 +369,13 @@ b03cf5a4c4ce	2026-12-04 Tradeweb Markets Media Tradeweb 完成首笔全电子化
 8bc42932c5bd	2026-12-04 Cboe Global Markets Markets Media 专访 Cboe 的 Heidi Fischer：应.md
 c53456e3004e	2026-12-04 Huntington Bancshares Risk.net Huntington 衍生品抵押品增至四倍，达创纪录的.md
 f2492c6e46d8	2026-12-06 美国 OFR Finadium 美国金融研究办公室年报聚焦回购市场数据分析.md
+218265fdce66	2026-12-07 FCA 英格兰银行 FCA 与英格兰银行发布英国批发市场代币化转型路线图.md
+85c16cd99f03	2026-12-07 FCA 英格兰银行 Finadium 英国监管机构计划 2027 年上半年开展代币化回购实盘试验.md
+6c358ae8a75f	2026-12-07 EBA 发布修订后《银行恢复与处置指令》（BRRD3）授权任务交付路线图.md
+4074ec29c863	2026-12-07 EBA 就监管与处置数据请求指引征求意见.md
+260521c83a88	2026-12-07 Norton Rose Fulbright Regulation Tomorrow 客户分类：关键实务问题.md
+b0b961851a8b	2026-12-07 CME Group FX News Group CME Securities Clearing 正式上线，完成首笔美债.md
+57d1907f7cba	2026-12-07 Euroclear Clearstream Markets Media Euroclear 与 Clearstream.md
+5a6dc762d70b	2026-12-07 LCH Finadium LCH 联合多家大型机构完成代币化抵押品试点.md
+3866079e3170	2026-12-07 加拿大市场 Finadium 代币化与加拿大抵押品流动性的经济账.md
+b608f5967ff9	2026-12-07 ISDA 发布动画短片：智能合约在衍生品市场中的作用.md
