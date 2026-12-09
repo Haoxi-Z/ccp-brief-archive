@@ -379,3 +379,14 @@ b0b961851a8b	2026-12-07 CME Group FX News Group CME Securities Clearing 正式�
 5a6dc762d70b	2026-12-07 LCH Finadium LCH 联合多家大型机构完成代币化抵押品试点.md
 3866079e3170	2026-12-07 加拿大市场 Finadium 代币化与加拿大抵押品流动性的经济账.md
 b608f5967ff9	2026-12-07 ISDA 发布动画短片：智能合约在衍生品市场中的作用.md
+5832937b6ff0	2026-12-08 SEC Markets Media SEC 提议允许经纪交易商托管非证券类加密资产.md
+8a236e5b9690	2026-12-08 欧洲议会 ECON Regulation Tomorrow 欧洲议会 ECON 委员会支持欧盟层面监管及金融市场一体化.md
+7f928295c284	2026-12-08 EBA Regulation Tomorrow EBA 就取消部分监管报送通知要求发布意见.md
+577a4fa15f14	2026-12-08 英国财政部 Markets Media 英国数字金边债券（DIGIT）试点增加发行后服务.md
+03468037d60b	2026-12-08 卡塔尔央行 Finadium 卡塔尔央行在彭博 E-Bond 平台推出银行间回购市场.md
+b070d77d2e79	2026-12-08 ClearToken Markets Media Finadium ClearToken 获英格兰银行 UK EMIR.md
+e8e6cd67b6d4	2026-12-08 ICE Futures U.S. Markets Media ICE Futures U.S. 向 CFTC 提交接受.md
+b73e1ceab204	2026-12-08 港交所 Markets Media 港交所将与上海黄金交易所合作推出人民币黄金期货.md
+ad475d8b5ea1	2026-12-08 美国回购市场 Finadium 交易商与货币基金美债回购利率出现异常定价差异.md
+0ce095cdabea	2026-12-08 GLMX Finadium 视频：GLMX 首席运营官谈引入货币基金等非电子化回购用户.md
+0cfec6b035f8	2026-12-08 ICMA Finadium ICMA：回购市场鲜有失序迹象，但需关注年末压力.md
