@@ -390,3 +390,15 @@ b73e1ceab204	2026-12-08 港交所 Markets Media 港交所将与上海黄金交�
 ad475d8b5ea1	2026-12-08 美国回购市场 Finadium 交易商与货币基金美债回购利率出现异常定价差异.md
 0ce095cdabea	2026-12-08 GLMX Finadium 视频：GLMX 首席运营官谈引入货币基金等非电子化回购用户.md
 0cfec6b035f8	2026-12-08 ICMA Finadium ICMA：回购市场鲜有失序迹象，但需关注年末压力.md
+67cea8eee9ff	2026-12-09 欧洲议会 Markets Media 欧洲议会支持现货股票 CCP 强制清算互操作.md
+050bd2a94bec	2026-12-09 EBA：现行监管框架可有效管理 CSD 的剩余信用损失.md
+df6f4190b32a	2026-12-09 香港金管局 Finadium 香港金管局借助 CMU 三方回购推出每周 100 亿元人民币流动资金投标安排.md
+59b830415f16	2026-12-09 ESMA EBA EIOPA 欧洲三大监管机构上线欧盟范围金融教育项目资料库.md
+d93940a3a660	2026-12-09 英国上议院 Regulation Tomorrow 英国上议院金融服务监管委员会发布监管机构问责报告.md
+ea89427b9ab4	2026-12-09 ASIC Regulation Tomorrow 澳大利亚 ASIC 发布有利于市场的「不采取行动」立场.md
+61cec86e73e8	2026-12-09 JSCC：VaR 保证金计算软件（VMA）升级至 5.0 版.md
+0c65ca794c25	2026-12-09 JSCC 公布「上市衍生品 2027 年 8 月项目」变更概要及相关资料.md
+2e93b60e1d8a	2026-12-09 Cboe Ondo Finance Markets Media Cboe 与 Ondo Finance 探索代币化证券.md
+148785986499	2026-12-09 Broadridge Markets Media Broadridge 成为首家将自身股票代币化的标普 500 公司.md
+ed6e0170f760	2026-12-09 BMLL Simudyne Finadium AI 市场模拟模型：资本市场的「瑞士军刀」.md
+95298105d490	2026-12-09 Transcend Finadium 视频：Transcend 首席运营官谈回购交易台接入 DLT 的实务要求.md
