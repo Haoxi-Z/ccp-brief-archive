@@ -402,3 +402,12 @@ ea89427b9ab4	2026-12-09 ASIC Regulation Tomorrow 澳大利亚 ASIC 发布有利�
 148785986499	2026-12-09 Broadridge Markets Media Broadridge 成为首家将自身股票代币化的标普 500 公司.md
 ed6e0170f760	2026-12-09 BMLL Simudyne Finadium AI 市场模拟模型：资本市场的「瑞士军刀」.md
 95298105d490	2026-12-09 Transcend Finadium 视频：Transcend 首席运营官谈回购交易台接入 DLT 的实务要求.md
+106b18239d3a	2026-12-10 Euroclear AD Depository Finadium 阿布扎比证券交易所旗下存管机构加入 Euroclea.md
+0ee2f7b273f4	2026-12-10 LCH 渣打银行 Finadium 渣打银行以 LCH RepoClear 担保会员身份在 GLMX 完成首笔交易.md
+7696542507ff	2026-12-10 LSEG Broadridge Finadium LSEG 与 Broadridge 打通数字基础设施，支持链上融资.md
+be942922a4a7	2026-12-10 欧盟银行业 Risk.net 欧盟银行 OTC 清算比例逆全球趋势上升.md
+94f2ea4e64db	2026-12-10 Marex Markets Media Marex 的 Tina Lindstrom 谈原油衍生品之外的机会.md
+55edf831312b	2026-12-10 ESMA 瑞典金融监管局 Jimmy Kvarnström 获任 ESMA 副主席.md
+2c41a4520507	2026-12-10 ESMA 指出无形资产财务报告的改进方向.md
+f8ae35a3a1a1	2026-12-10 英格兰银行批发现金分销市场监管制度 2026 年年报.md
+f7ba128ffb22	2026-12-10 英格兰银行周报（2026 年 12 月 9 日）.md
