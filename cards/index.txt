@@ -411,3 +411,15 @@ be942922a4a7	2026-12-10 欧盟银行业 Risk.net 欧盟银行 OTC 清算比例�
 2c41a4520507	2026-12-10 ESMA 指出无形资产财务报告的改进方向.md
 f8ae35a3a1a1	2026-12-10 英格兰银行批发现金分销市场监管制度 2026 年年报.md
 f7ba128ffb22	2026-12-10 英格兰银行周报（2026 年 12 月 9 日）.md
+f10cea8112f4	2026-12-11 ESMA 就活跃账户要求（AAR）有效性发布征求证据文件.md
+a7543100dc1c	2026-12-11 欧盟委员会 Regulation Tomorrow 欧盟委员会通过 CSDR 下审慎风险管理要求门槛的监管技术标准（R.md
+9dffa9caa5f8	2026-12-11 FCA Regulation Tomorrow FCA 发布第 147 号手册通告（Handbook Notice 1.md
+6f388b887148	2026-12-11 纽约联储 Finadium 纽约联储将 DNB 列为常备回购便利交易对手.md
+1d7fa0d194be	2026-12-11 英格兰银行地区代表商业状况摘要（2026 年 12 月）.md
+9e26a144379e	2026-12-11 美国银行业 Risk.net 美国银行交易性衍生品净值回升 400 亿美元.md
+ef370960528d	2026-12-11 HQLAX HSBC Markets Media HQLAX 在 Canton 网络完成首笔证券借贷交易结算.md
+c26af4fa12fc	2026-12-11 NYSE Digital ATS Clear Street Markets Media NYSE Digital AT.md
+c2131db06626	2026-12-11 Kalshi Markets Media Kalshi 旗下 FCM 为保证金永续合约与事件合约铺路.md
+ab1bbc36f43f	2026-12-11 美国 ETF 市场（ETFGI） Markets Media 美国 ETF 年内净流入逼近 2 万亿美元.md
+c99433da9503	2026-12-11 美国资管业（Cerulli） Markets Media 美国零售客户资产首次超过机构客户资产.md
+1ba585240c05	2026-12-11 ISDA：韩元 KRW KFTC18 KRW02 利率基准方法论变更.md
