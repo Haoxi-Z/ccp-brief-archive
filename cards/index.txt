@@ -423,3 +423,5 @@ c2131db06626	2026-12-11 Kalshi Markets Media Kalshi 旗下 FCM 为保证金永�
 ab1bbc36f43f	2026-12-11 美国 ETF 市场（ETFGI） Markets Media 美国 ETF 年内净流入逼近 2 万亿美元.md
 c99433da9503	2026-12-11 美国资管业（Cerulli） Markets Media 美国零售客户资产首次超过机构客户资产.md
 1ba585240c05	2026-12-11 ISDA：韩元 KRW KFTC18 KRW02 利率基准方法论变更.md
+5dc7167611ae	2026-12-12 SEC Finadium 美国 SEC 提议修订 10c-1a 与 13f-2 规则，旨在简化报告并降低透明度风险.md
+e466ff3f095d	2026-12-12 TMPG（纽约联储发起） Finadium 美国国债市场实务小组警示 G-SIB 资产负债表管理对回购市场的影响.md
