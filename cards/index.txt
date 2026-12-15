@@ -425,3 +425,19 @@ c99433da9503	2026-12-11 美国资管业（Cerulli） Markets Media 美国零售�
 1ba585240c05	2026-12-11 ISDA：韩元 KRW KFTC18 KRW02 利率基准方法论变更.md
 5dc7167611ae	2026-12-12 SEC Finadium 美国 SEC 提议修订 10c-1a 与 13f-2 规则，旨在简化报告并降低透明度风险.md
 e466ff3f095d	2026-12-12 TMPG（纽约联储发起） Finadium 美国国债市场实务小组警示 G-SIB 资产负债表管理对回购市场的影响.md
+e1c80071cd6b	2026-12-14 FSB 就监测主权债市场非银杠杆的全球统一指标征求意见.md
+7ebd1c9b6614	2026-12-14 SEC Risk.net 美债清算倒计时：现券平静，回购令人担忧.md
+d12aee091631	2026-12-14 ESMA 发布欧盟股票市场结构数据评估报告.md
+165247b0050a	2026-12-14 CFTC 宣布持仓报告（COT）每周两次发布将于 12 月 16 日启动.md
+515c7391da4e	2026-12-14 FCA Regulation Tomorrow FCA 发布 PS26 29：简化零售投资产品披露.md
+79abd6553dcd	2026-12-14 JSCC 新增利率互换清算参与者.md
+4806028aef2e	2026-12-14 JSCC 公告签订 IRS 清算经纪协议.md
+48a0021d78e3	2026-12-14 CME Markets Media CME 外汇现货 FX Spot+ 与欧元 美元期货成交量创纪录.md
+19fc561280eb	2026-12-14 Euronext Securities Euroclear Bloomberg 地盘之争与降价冲击欧洲零散的市场基础设.md
+083996a696ee	2026-12-14 Clearstream FX News Group Clearstream 与 ARK Invest Europe 合.md
+4b45db64ab25	2026-12-14 OSTTRA Finadium OSTTRA：清算强制令应效仿 CFTC 交易后风险压缩豁免.md
+0d68732d1d20	2026-12-14 美国交易所 BMLL Finadium BMLL：美股 23 5 交易首夜隔夜名义成交 94 亿美元.md
+3c6f2189bbf3	2026-12-14 CloudMargin Finadium CloudMargin：抵押品与保证金运营需为代理式 AI 提供确定性底层.md
+b71f1bb8ba33	2026-12-14 Group-IB Finadium 网络安全公司称 2026 下半年针对金融业的 AI 代理攻击激增.md
+df69a938225b	2026-12-14 LSEG Lipper ETFGI Markets Media 欧洲 ETF 月度净流入创历史新高.md
+42c3763dcc78	2026-12-14 US SIF Markets Media US SIF：美国可持续投资市场预计增长.md
