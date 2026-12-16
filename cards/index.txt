@@ -441,3 +441,21 @@ d12aee091631	2026-12-14 ESMA 发布欧盟股票市场结构数据评估报告.md
 b71f1bb8ba33	2026-12-14 Group-IB Finadium 网络安全公司称 2026 下半年针对金融业的 AI 代理攻击激增.md
 df69a938225b	2026-12-14 LSEG Lipper ETFGI Markets Media 欧洲 ETF 月度净流入创历史新高.md
 42c3763dcc78	2026-12-14 US SIF Markets Media US SIF：美国可持续投资市场预计增长.md
+1dbc538b9ba3	2026-12-15 英格兰银行回应 IEO 对其金融市场基础设施监管方式的评估.md
+27c20ad18fd6	2026-12-15 FSB 发布《2026 年非银金融中介全球监测报告》：规模升至 298.1 万亿美元.md
+b28f9505700d	2026-12-15 BIS 巴塞尔委员会 巴塞尔委员会评估香港特区巴塞尔 III 信用风险和操作风险加权资产标准为“合规”.md
+0371b1590581	2026-12-15 SEC Markets Media ICI、MFA 支持 SEC 恢复固定收益证券跨基金交易的提案.md
+375fb0bb5b18	2026-12-15 SEC Finadium 评论：SEC 重新提出的 10c-1a 规则降低复杂度，但公开数据仍难解读.md
+a36ccff91076	2026-12-15 BIS 巴塞尔委员会 Risk.net 系统重要性银行会否逃过巴塞尔的识别？.md
+b532948cdc21	2026-12-15 Norton Rose Fulbright Regulation Tomorrow 全球资产管理监管综述第 6 期.md
+211d73826b0c	2026-12-15 Eurex Clearing Risk.net Eurex 拟寻求 CFTC 许可，为美国客户提供交叉保证金.md
+d0968e219717	2026-12-15 JSCC：因贵金属期货 期权保证金调整，修订 AS-VaR 参数设定方法（致投资者）.md
+098c95a60dc5	2026-12-15 Eurex Repo Finadium Eurex Repo 11 月成交量与交易活动创纪录.md
+d3a06400218b	2026-12-15 DTCC Finadium DTCC 在场外衍生品报告服务中引入机器学习识别异常.md
+8fe61e560e7e	2026-12-15 港交所 Markets Media 港交所拟于 2027 年 3 月推出港元 离岸人民币（HKD CNH）期货.md
+5e3b01c83364	2026-12-15 ICE Markets Media ICE 推出微型 NYSE 指数期货.md
+aaf07003fcbf	2026-12-15 Clear Street Lynq Markets Media 期货经纪商（FCM）通过 Lynq 接受代币化国债基金.md
+87f08c795dd5	2026-12-15 BNY Finadium 视频：BNY 的 Nate Wuerffel 谈“以抵押品代替现金”（Collateral-.md
+35bf6afd75ca	2026-12-15 Nasdaq AxiomSL Finadium Nasdaq AxiomSL 在监管报告平台中引入代理式 AI.md
+c0078054321a	2026-12-15 ACC Finadium ACC 警示软件行业私募信贷的再融资风险.md
+c1f8e85492e2	2026-12-15 Houlihan Lokey Finadium Houlihan Lokey：数字资产公司已成为传统金融卖方可靠的退出.md
