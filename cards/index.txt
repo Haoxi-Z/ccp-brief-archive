@@ -459,3 +459,21 @@ aaf07003fcbf	2026-12-15 Clear Street Lynq Markets Media 期货经纪商（FCM）
 35bf6afd75ca	2026-12-15 Nasdaq AxiomSL Finadium Nasdaq AxiomSL 在监管报告平台中引入代理式 AI.md
 c0078054321a	2026-12-15 ACC Finadium ACC 警示软件行业私募信贷的再融资风险.md
 c1f8e85492e2	2026-12-15 Houlihan Lokey Finadium Houlihan Lokey：数字资产公司已成为传统金融卖方可靠的退出.md
+8b65cb133268	2026-12-16 ESMA 与印度国际金融服务中心管理局（IFSCA）签署谅解备忘录.md
+02e4cdacf9ce	2026-12-16 Regulation Tomorrow 英国财政部 Regulation Tomorrow 《2000 年金融服务与市.md
+126211bbb579	2026-12-16 Regulation Tomorrow 英国财政部 Regulation Tomorrow 《2027 年中央对手方（.md
+680d4d68995d	2026-12-16 英格兰银行 Regulation Tomorrow 英格兰银行发布 FMI 规则与政策的轻微及低影响修订.md
+8b3e41eaac1a	2026-12-16 英国财政部 Regulation Tomorrow 《2023 年金融服务与市场法（第 12 号生效及保留条款）（修订.md
+81958a76ab0a	2026-12-16 FCA Regulation Tomorrow FCA 发布 CP26 39 进展更新.md
+234d14d749f6	2026-12-16 PRA Regulation Tomorrow PRA 致 CFO 函：重大风险转移（SRT）交易审查结果.md
+b6353f83e514	2026-12-16 欧盟委员会 Regulation Tomorrow 欧盟委员会通过授权法案，修订处置计划及集团处置计划内容的 RTS.md
+1afac5fdae9b	2026-12-16 EBA 提出针对性改进建议，提升欧盟各监管机构协作与公共行动效率.md
+fab0e74ec14e	2026-12-16 EBA EIOPA ESMA 欧洲三大监管机构依据 DORA 认定 19 家关键 ICT 第三方服务商.md
+d2370eb0dc75	2026-12-16 Regulation Tomorrow Regulation Tomorrow 反洗钱 反恐融资（AML CFT）相关.md
+ae4aecbdf9b8	2026-12-16 FSB Finadium 评论：FSB 的非银回购监测方案难以达成目标.md
+1350b70d248f	2026-12-16 SEC Finadium SEC 就实益所有权申报违规与投资顾问 RTW Investments 达成和解.md
+c8fc628e85ca	2026-12-16 Euroclear 法兰西银行 Markets Media 法兰西银行与 Euroclear 推出代币化可转让欧洲商业.md
+6a0e37e57273	2026-12-16 Eurex Clearing Markets Media Eurex Clearing CEO Laura Bayle.md
+ee7bec65caa4	2026-12-16 Coinbase Derivatives Markets Media Coinbase 在美国推出股票永续期货.md
+258330a07d05	2026-12-16 衍生品市场 DerivSource 7×24 衍生品市场引发抵押品与法律文件问题.md
+e2f23bc4c03d	2026-12-16 State Street Finadium 视频：State Street 的 Travis Keltner 谈 20.md
