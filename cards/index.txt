@@ -477,3 +477,16 @@ c8fc628e85ca	2026-12-16 Euroclear 法兰西银行 Markets Media 法兰西银行�
 ee7bec65caa4	2026-12-16 Coinbase Derivatives Markets Media Coinbase 在美国推出股票永续期货.md
 258330a07d05	2026-12-16 衍生品市场 DerivSource 7×24 衍生品市场引发抵押品与法律文件问题.md
 e2f23bc4c03d	2026-12-16 State Street Finadium 视频：State Street 的 Travis Keltner 谈 20.md
+5b81781421f2	2026-12-17 美联储 Finadium 美联储 SCOOS 调查：回购 CCP 对部分交易商资产负债表配置产生正面影响.md
+bab961de0d87	2026-12-17 EBA 提出欧盟薪酬规则的针对性简化建议.md
+7e8ab8b076ec	2026-12-17 EBA 发现环境与社会因素影响信用风险，但现阶段支持运用监管工具而非设定专门资本要求.md
+af006074fc9d	2026-12-18 FCA 确认修改按揭规则以扩大购房可及性（PS26 30）.md
+1c42b8406aec	2026-12-17 FCA Regulation Tomorrow FCA 发布晚年按揭市场研究中期报告.md
+ffb2718cc40e	2026-12-17 英格兰银行周报（截至 2026 年 12 月 16 日）.md
+78158eefa30e	2026-12-17 英格兰银行公布 2028 年货币政策委员会（MPC）会议日程.md
+db63c389bb67	2026-12-17 Norton Rose Fulbright Regulation Tomorrow 金融服务监管 ESG 动态汇编.md
+5f1e7b10fd1e	2026-12-17 CME Markets Media CME Eris SOFR 互换期货未平仓量达 1,000 亿美元.md
+0c6b8c9ac5b8	2026-12-17 Euroclear UK & International DTCC Markets Media 英国 T+1 就绪度调.md
+e1ca7ed10727	2026-12-17 Kaiko Markets Media Kaiko 拟为所有 7×24 交易资产提供数据与基准.md
+f89e8bf1e6a6	2026-12-17 ISLA FIMMDA Finadium ISLA 为 GMSLA 增加印度 FIMMDA 附录，适用于政府债券借贷交.md
+6a72d62fda64	2026-12-17 AIMA Finadium AIMA：家族办公室杠杆中 6% 来自回购 TRS，多数计划增配对冲基金.md
