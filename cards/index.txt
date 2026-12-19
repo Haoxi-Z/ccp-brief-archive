@@ -490,3 +490,9 @@ db63c389bb67	2026-12-17 Norton Rose Fulbright Regulation Tomorrow 金融服务�
 e1ca7ed10727	2026-12-17 Kaiko Markets Media Kaiko 拟为所有 7×24 交易资产提供数据与基准.md
 f89e8bf1e6a6	2026-12-17 ISLA FIMMDA Finadium ISLA 为 GMSLA 增加印度 FIMMDA 附录，适用于政府债券借贷交.md
 6a72d62fda64	2026-12-17 AIMA Finadium AIMA：家族办公室杠杆中 6% 来自回购 TRS，多数计划增配对冲基金.md
+36e07838ac7c	2026-12-18 ESMA 发布新一批 Q&A：涉及 EMIR 交易报告与交易报告库.md
+05796bce1327	2026-12-18 EBA 推出更简单、更智能、更具比例性的监管报告要求（ITS 修订最终方案）.md
+f0fb60ef59e7	2026-12-18 英国财政部 Regulation Tomorrow 《2026 年证券化（修订及杂项规定）条例》发布.md
+d48306ce9f92	2026-12-18 JSCC 发布黄金、铂金现金结算滚动现货期货停止交易后的清算结算操作指引（致投资者）.md
+6339d735ea31	2026-12-18 tZERO Franklin Templeton Markets Media tZERO 获批成为 BENJI 代币化.md
+6d19a693261d	2026-12-18 Kurtosys T. Rowe Price Markets Media T. Rowe Price 接入 Kurto.md
