@@ -496,3 +496,4 @@ f0fb60ef59e7	2026-12-18 英国财政部 Regulation Tomorrow 《2026 年证券化
 d48306ce9f92	2026-12-18 JSCC 发布黄金、铂金现金结算滚动现货期货停止交易后的清算结算操作指引（致投资者）.md
 6339d735ea31	2026-12-18 tZERO Franklin Templeton Markets Media tZERO 获批成为 BENJI 代币化.md
 6d19a693261d	2026-12-18 Kurtosys T. Rowe Price Markets Media T. Rowe Price 接入 Kurto.md
+e3c4cc25bdb5	2026-12-21 JSCC 公告新签订一项 IRS 清算经纪协议.md
