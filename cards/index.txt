@@ -497,3 +497,12 @@ d48306ce9f92	2026-12-18 JSCC 发布黄金、铂金现金结算滚动现货期货
 6339d735ea31	2026-12-18 tZERO Franklin Templeton Markets Media tZERO 获批成为 BENJI 代币化.md
 6d19a693261d	2026-12-18 Kurtosys T. Rowe Price Markets Media T. Rowe Price 接入 Kurto.md
 e3c4cc25bdb5	2026-12-21 JSCC 公告新签订一项 IRS 清算经纪协议.md
+1c9bb141b1bf	2026-12-21 ESMA 就简化 CCP 处置联席会议与处置计划规则征求意见.md
+ad42552bba19	2026-12-21 英格兰银行发布 12 月货币市场委员会纪要：讨论 MiniCREST 应急结算服务与年末回购市场.md
+2b95d6cde55f	2026-12-21 ESMA 更新 MiFIR 透明度手册，纳入衍生品透明度和综合行情带指引.md
+44c63a5f4d69	2026-12-21 ESMA 发布 2026 年货币市场基金压力测试参数.md
+0219c7db2292	2026-12-21 AFM（荷兰） Regulation Tomorrow 荷兰金融市场管理局发布系统化内部撮合商（SI）报告.md
+4e170bbeeb7e	2026-12-22 CDCC Risk.net CDCC 违约基金规模创新高.md
+e8ec5a19d4e8	2026-12-22 JSCC 公告新签 IRS 清算经纪协议，新增 5 家 Tudor、Xantium 名下客户.md
+70e650ab3f15	2026-12-21 JSCC 将在 2027 年继续免收客户清算开户费.md
+785a354e9832	2026-12-21 BlueCrest Markets Media BlueCrest 量化信用投资经理谈系统化信用交易工具.md
