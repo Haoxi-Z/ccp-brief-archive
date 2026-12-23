@@ -506,3 +506,9 @@ ad42552bba19	2026-12-21 英格兰银行发布 12 月货币市场委员会纪要�
 e8ec5a19d4e8	2026-12-22 JSCC 公告新签 IRS 清算经纪协议，新增 5 家 Tudor、Xantium 名下客户.md
 70e650ab3f15	2026-12-21 JSCC 将在 2027 年继续免收客户清算开户费.md
 785a354e9832	2026-12-21 BlueCrest Markets Media BlueCrest 量化信用投资经理谈系统化信用交易工具.md
+b8027c086554	2026-12-22 ESMA EBA EIOPA 联合上诉委员会驳回 InterXion 对 DORA 关键 ICT 第三方服务商认定的上.md
+8c2af2caac78	2026-12-22 EBA 就简化减少自有资金和合格负债的事先许可流程征求意见，并建议进一步简化监管框架.md
+575c523d4c2c	2026-12-22 Gemini Olympus 将为 CFTC 监管交易所 JuiceX 提供清算服务.md
+2ad3ab4aa9d9	2026-12-22 Tradeweb Markets Media 固定收益市场短期内不会转向 24 7 交易.md
+5698f4a29cf8	2026-12-22 Bloomberg Intelligence Markets Media 2027 展望：Bloomberg Inte.md
+138e86568f31	2026-12-22 UBS Markets Media 2027 展望：UBS 的 Todd Lopez 关注代币化、延长交易时段与 Ru.md
