@@ -512,3 +512,12 @@ b8027c086554	2026-12-22 ESMA EBA EIOPA 联合上诉委员会驳回 InterXion 对
 2ad3ab4aa9d9	2026-12-22 Tradeweb Markets Media 固定收益市场短期内不会转向 24 7 交易.md
 5698f4a29cf8	2026-12-22 Bloomberg Intelligence Markets Media 2027 展望：Bloomberg Inte.md
 138e86568f31	2026-12-22 UBS Markets Media 2027 展望：UBS 的 Todd Lopez 关注代币化、延长交易时段与 Ru.md
+2a866aafaade	2026-12-23 ESMA 发布 11–12 月《Spotlight on Markets》通讯，回顾年末重点工作.md
+07ed2ef0a8f2	2026-12-23 EBA 发布五份报告，建议有针对性地简化欧盟信用风险框架，涵盖证券融资交易.md
+1bc76e850e64	2026-12-23 SEC Markets Media SEC 废除 Rule 611，或加快代币化股票交易.md
+1d262f59fc16	2026-12-23 纽约联储 Finadium 纽约联储将 Western Alliance Bank 列入常备回购对手方.md
+818552b73012	2026-12-23 迅清结算（CMU OmniClear） 上海清算所 MCSD 债券通「南向通」延伸至澳门债券市场，迅清结算与上海清算所.md
+55e66074f504	2026-12-23 CME Securities Clearing Risk.net 清算会员测试 CME 美债现券清算通道，回购才是关键.md
+d1d2a634f540	2026-12-23 OTC 衍生品清算市场（CFTC 数据） DerivSource CFTC 周报数据显示，各类 OTC 衍生品集中清算.md
+43a7b1118410	2026-12-23 DTCC Markets Media 2027 展望：DTCC 的 Val Wotton 称欧洲 T+1 准备重在全行.md
+855cc0b3ca5a	2026-12-23 TMX Markets Media 2027 展望：TMX 的 Luc Fortin 谈延长交易时段与技术升级.md
