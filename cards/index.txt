@@ -528,3 +528,11 @@ d238256bbe29	2026-12-24 ISDA-Actrix 美国国债回购市场清算指标（2026 
 94016203e613	2026-12-23 SEBI Elets BFSI 印度 SEBI 放宽清算公司自有资金及核心结算保障基金的可投资范围.md
 1b2535ce3347	2026-12-28 美国 G-SIB（OTC 衍生品市场数据） Risk.net 美国 G-SIB 利率衍生品公允价值单季增加 4,260.md
 e840aa8faed1	2026-12-28 DTCC Edaily DTCC：代币化的瓶颈不在发行，而在抵押品转移.md
+5b1a2ab12d43	2026-12-28 SEC CMESC SEC 批准 CME 证券清算公司（CMESC）修订美债交易提交规则.md
+60bc6e22ed57	2026-12-28 SEC ICE Clear Credit SEC 延长 ICE Clear Credit 美债清算服务规则的审议期限至.md
+460398059e82	2026-12-28 SEC OCC OCC 拟取消清算基金月度缩减 5% 的固定上限，改由风险委员会设定.md
+04493a7b31b4	2026-12-28 SEC ICE Clear Credit SEC 批准 ICE Clear Credit 修订 CDS 清算规则、日终.md
+f14aaa125758	2026-12-28 OCC Markets Media DTCC 前 CEO Michael Bodson 将出任 OCC 董事会主席，E.md
+76dd4b5674ff	2026-12-28 LCH CME Risk.net 南非 Jibar 转换临近：LCH 与 CME 准备 4 月将存量互换转为 Zaro.md
+3489cfca06e2	2026-12-29 JSCC 公告新签订一项 IRS 清算经纪协议.md
+ea8b710052ad	2026-12-28 Crossover Markets Markets Media 2027 展望：Crossover Markets C.md
