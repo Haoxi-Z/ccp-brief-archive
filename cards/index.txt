@@ -536,3 +536,7 @@ f14aaa125758	2026-12-28 OCC Markets Media DTCC 前 CEO Michael Bodson 将出任 
 76dd4b5674ff	2026-12-28 LCH CME Risk.net 南非 Jibar 转换临近：LCH 与 CME 准备 4 月将存量互换转为 Zaro.md
 3489cfca06e2	2026-12-29 JSCC 公告新签订一项 IRS 清算经纪协议.md
 ea8b710052ad	2026-12-28 Crossover Markets Markets Media 2027 展望：Crossover Markets C.md
+74873ce5aad5	2026-12-29 FCA 提醒消费者使用 AI 代理投资时保持控制权：八分之一受访者愿意让其代为投资.md
+05944ab93f6a	2026-12-29 OCC Markets Media OCC 计划扩大证券借贷清算准入，并增加非现金抵押品选项.md
+24ae6d356d68	2026-12-30 JSCC 公告又一项 IRS 清算经纪协议，客户为池田泉州银行.md
+fd21a14e5392	2026-12-29 Triad Securities Markets Media 2027 展望：Triad Securities CTO.md
