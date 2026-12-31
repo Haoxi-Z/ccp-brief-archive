@@ -540,3 +540,6 @@ ea8b710052ad	2026-12-28 Crossover Markets Markets Media 2027 展望：Crossover 
 05944ab93f6a	2026-12-29 OCC Markets Media OCC 计划扩大证券借贷清算准入，并增加非现金抵押品选项.md
 24ae6d356d68	2026-12-30 JSCC 公告又一项 IRS 清算经纪协议，客户为池田泉州银行.md
 fd21a14e5392	2026-12-29 Triad Securities Markets Media 2027 展望：Triad Securities CTO.md
+ea5414839ccb	2026-12-30 CFTC Markets Media 美国法院暂停 CFTC 对单一股票永续期货的批准.md
+6be3847af597	2026-12-31 美国 G-SIB（OTC 衍生品市场数据） Risk.net 美国 G-SIB 外汇远期名义本金单季增加 2.1 万亿.md
+0ba796983b29	2026-12-30 ISDA DerivSource ISDA 欢迎美国 Basel III 最终规则对衍生品资本要求的调整.md
