@@ -543,3 +543,7 @@ fd21a14e5392	2026-12-29 Triad Securities Markets Media 2027 展望：Triad Secur
 ea5414839ccb	2026-12-30 CFTC Markets Media 美国法院暂停 CFTC 对单一股票永续期货的批准.md
 6be3847af597	2026-12-31 美国 G-SIB（OTC 衍生品市场数据） Risk.net 美国 G-SIB 外汇远期名义本金单季增加 2.1 万亿.md
 0ba796983b29	2026-12-30 ISDA DerivSource ISDA 欢迎美国 Basel III 最终规则对衍生品资本要求的调整.md
+6969af390795	2026-12-31 中国证监会 证监会就《证券公司衍生品交易业务管理规定（征求意见稿）》公开征求意见.md
+74b67725d8bb	2026-12-31 SEC Trend & Ticker 美债清算规则现券阶段开始适用，回购阶段为 2027 年 6 月 30 日.md
+07656a781465	2026-12-31 CFTC Markets Media 单一股票永续合约诉讼披露竞争影响：Citadel Securities 与 Cb.md
+4dc4d7be1cec	2026-12-31 Clear Street Markets Media 2027 展望：Clear Street 取得伦敦证交所清算会员.md
